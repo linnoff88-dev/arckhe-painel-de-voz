@@ -1,26 +1,27 @@
 <!doctype html>
 <html lang="es">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Dale voz a tu agente con el Panel de Voz · ARCKHÉ</title>
 <meta name="description" content="Habla con tu asistente y sigue en el holograma cuándo escucha, procesa y responde.">
-<link rel="canonical" href="https://linnoff88-dev.github.io/arckhe-/guia/es/">
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-/guia/">
-<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-/guia/en/">
-<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-/guia/es/">
+<link rel="canonical" href="https://linnoff88-dev.github.io/arckhe-painel-de-voz/guia/es/">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-painel-de-voz/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-painel-de-voz/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-painel-de-voz/guia/es/">
 <meta property="og:title" content="Dale voz a tu agente con el Panel de Voz">
 <meta property="og:description" content="Habla con tu asistente y sigue en el holograma cuándo escucha, procesa y responde.">
-<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-/guia/assets/banner-es.jpg">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-painel-de-voz/guia/assets/../capa/capa.png">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#E2A23B; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#b9791d; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
@@ -51,7 +52,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(226,162,59,.12)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:760px){nav .links a.sec{display:none}}
   @media(max-width:520px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap} nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between} nav .btn{padding:.45em .7em;font-size:.82rem} .tgl{width:34px;height:34px}}
@@ -85,7 +86,7 @@
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:26px}
   .step>div,.card{min-width:0}
   p code,li code,td code{overflow-wrap:anywhere}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .ex{display:grid;grid-template-columns:1fr 1fr;gap:18px}
@@ -109,16 +110,16 @@
 <span class="clubpro"><a class="ARCKHÉ" href="https://ARCKHÉ AI">ARCKHÉ AI</a> <a class="pro" href="https://ARCKHÉ.pro">PRO</a></span>
 <div class="links"><a class="sec" href="#explicado">Lo que obtienes</a><a class="sec" href="#dia">El panel en tu día a día</a><a class="sec" href="#como">Cómo funciona</a><a class="sec" href="#comecar">Cómo empezar</a><a class="sec" href="#base">De dónde viene la idea</a><a class="sec" href="#prova">Qué puedes probar</a><span class="lang"><a href="../">PT</a><a href="../en/">EN</a><a class=on aria-current=page href="./">ES</a></span>
 <button class="tgl" id="themeToggle" aria-label="Cambiar tema" title="Cambiar tema">🌙</button>
-<a class="btn" href="https://github.com/linnoff88-dev/painel-de-voz">GitHub</a></div>
+<a class="btn" href="https://github.com/linnoff88-dev/arckhe-painel-de-voz">GitHub</a></div>
 </div></nav>
 <header class="hero" id="top"><div class="glow"></div><div class="wrap">
 <div><a class="chip" href="https://github.com/FatihMakes/Mark-LVII">FatihMakes · Mark-LVII</a><h1>Dale voz a tu agente con el Panel de Voz</h1>
 <p class="lead">Habla con tu asistente y sigue en el holograma cuándo escucha, procesa y responde.</p>
 <div class="cta"><a class="btn" href="../../app/">Abrir demostración (en portugués)</a><a class="btn ghost" href="#comecar">Cómo empezar</a></div><p class="sub" style="margin-top:14px">El panel público usa respuestas de ejemplo. La conversación con tu asistente se ejecuta mediante el puente instalado en la computadora.</p></div>
-<figure><img src="../assets/banner-es.jpg" alt="Panel de Voz"></figure></div></header>
+<figure><img src="../assets/../capa/capa.png" alt="Panel de Voz"></figure></div></header>
 <main>
 <section id="resumo" class="resumo"><div class="wrap"><h2>En resumen</h2><p>El Panel de Voz es una interfaz para quienes usan o quieren crear un asistente personal como Intelecto. Reúne el micrófono, texto que puedes corregir, conversación y un núcleo holográfico que muestra el estado del asistente. En la demostración, escuchas un briefing, un resumen hablado con datos ficticios. Para conversar con tu propio asistente, instala el puente local, el programa que conecta el panel con el asistente de tu computadora. La idea surgió de Mark-LVII, de FatihMakes.</p>
-<figure style="margin:26px 0 0;border:1px solid var(--line);border-radius:16px;overflow:hidden"><img src="../assets/banner-grade-es.jpg" alt="Panel de Voz · Lo que obtienes" loading="lazy" style="width:100%;display:block"></figure>
+<figure style="margin:26px 0 0;border:1px solid var(--line);border-radius:16px;overflow:hidden"><img src="../assets/../capa/capa.png" alt="Panel de Voz · Lo que obtienes" loading="lazy" style="width:100%;display:block"></figure>
 </div></section>
 <section id="explicado"><div class="wrap"><h2>Lo que obtienes</h2><div class="grid g3"><div class="card"><h3>Habla y revisa</h3><p>Comprueba lo que entendió el micrófono y corrige nombres u horarios antes de enviar.</p></div><div class="card"><h3>Sigue la respuesta</h3><p>El holograma cambia de ritmo mientras el panel graba, procesa o habla. La conversación guarda las respuestas de la pestaña abierta.</p></div><div class="card"><h3>Conecta tu asistente</h3><p>Usa Intelecto v2 o conecta otro agente mediante un puente. El panel funciona con el motor que elijas y adaptes.</p></div></div></div></section>
 <section id="base"><div class="wrap"><h2>De dónde viene la idea</h2><p class="sub">Mark-LVII demuestra voz, avatar, briefing y control de la computadora. En el código también encontramos tareas reanudables, rutinas con horario de silencio y verificación de citas. El análisis muestra qué puede convertirse en un plugin, una extensión que añade una función al asistente.</p>
@@ -134,7 +135,7 @@
 <section id="prova"><div class="wrap"><h2>Qué puedes probar</h2><p class="sub">El briefing de demostración tiene una narración lista. En la instalación local, el panel graba cuando se le solicita, transcribe para que puedas revisar el texto y recibe la respuesta de Intelecto v2 o de un adaptador compatible.</p></div></section>
 <section id="faq"><div class="wrap"><h2>Preguntas frecuentes</h2><details><summary>¿Necesito una cuenta en algún servicio de inteligencia artificial?</summary><p>La demostración funciona sin cuenta. Para conversar con tu agente, instala el puente y elige qué programa generará las respuestas en tu computadora.</p></details></div></section>
 </main>
-<footer><div class="wrap"><p>Panel de Voz · <a href="https://github.com/linnoff88-dev/painel-de-voz">GitHub</a> · <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p></div></footer>
+<footer><div class="wrap"><p>Panel de Voz · <a href="https://github.com/linnoff88-dev/arckhe-painel-de-voz">GitHub</a> · <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p></div></footer>
 <script>
 const themeButton = document.querySelector('#themeToggle');
 function updateTheme(light) {

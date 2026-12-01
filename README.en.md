@@ -1,6 +1,6 @@
 # Voice Panel
 
-[![Voice Panel](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/en/)
+[![Voice Panel](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-painel-de-voz/guia/en/)
 
 **[Português](README.md) · English · [Español](README.es.md)**
 
@@ -8,7 +8,7 @@
 
 Voice Panel is an interface for people who use or want to build a personal assistant like Intelecto. It brings together a microphone, editable text, conversation, and a holographic core that shows the assistant's state. In the demo, you can hear a briefing, a spoken summary with fictional data. To talk to your own assistant, install the local bridge, the program that connects the panel to the assistant on your computer. The idea came from Mark-LVII by FatihMakes.
 
-[Open panel](https://linnoff88-dev.github.io/arckhe-/app/) · [Guide](https://linnoff88-dev.github.io/arckhe-/guia/en/) · [Plugin analysis](docs/ANALISE-MARK-LVII.md)
+[Open panel](https://linnoff88-dev.github.io/arckhe-painel-de-voz/arckhe-/app/) · [Guide](https://linnoff88-dev.github.io/arckhe-painel-de-voz/guia/en/) · [Plugin analysis](docs/ANALISE-MARK-LVII.md)
 
 > Read this project's README and find out which assistant I already use. Explain how to connect Voice Panel to it and how to test local recording. Show what you plan to change and wait for my approval before modifying my system.
 
@@ -25,7 +25,7 @@ The public page has a fictional narrated briefing, a Canvas hologram, and text s
 Use [Python 3.10 or later](https://www.python.org/downloads/), [Git](https://git-scm.com/install/), and a current browser. Open a terminal (PowerShell on Windows, Terminal on macOS or Linux), go to the folder where you keep your projects, and paste the block below. On Windows, replace `python3` with `py -3` if needed.
 
 ```bash
-git clone https://github.com/linnoff88-dev/painel-de-voz.git
+git clone https://github.com/linnoff88-dev/arckhe-painel-de-voz.git
 cd painel-de-voz
 python3 bridge.py
 ```
