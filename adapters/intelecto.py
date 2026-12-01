@@ -18,7 +18,7 @@ def create_agent(source: Path, model: str | None):
     from intelecto.provedores.ollama import Ollama
 
     os.environ['INTELECTO_HOME'] = os.path.expanduser(
-        os.environ.get('PAINEL_INTELECTO_HOME', '~/.painel-de-voz/intelecto'),
+        os.environ.get('PAINEL_INTELECTO_HOME', '~/.arckhe-painel-de-voz/intelecto'),
     )
     config = Config(provedor='ollama' if model else 'mock', modelo=model or 'mock', plugins=[])
     preparar_pastas(config)

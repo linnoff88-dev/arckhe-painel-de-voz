@@ -1,8 +1,8 @@
 ï»¿# Painel de Voz
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -59,7 +59,7 @@ Quem jêÂ¡ tem o ambiente do ARCKHÉvox com faster-whisper pode usar aquele 
    python3 bridge.py --intelecto ../intelecto-v2 --whisper-model base --piper-model pt_BR-faber-medium.onnx
    ```
 
-   O comando usa o motor simulado do Intelecto. Para conversar com um modelo de IA, abra o Ollama, rode `ollama list` em outro terminal e copie um nome da coluna `NAME`. Pare a ponte com Ctrl+C e execute a mesma linha acrescentando `--intelecto-model NOME-DO-MODELO-LOCAL`, com o nome copiado no lugar do marcador. A conversa passa pelo Ollama em `127.0.0.1:11434`. O adaptador mantêÂ©m estado prêÂ³prio em `~/.painel-de-voz/intelecto` e abre a conversa com um registro vazio de ferramentas. A memêÂ³ria direta do Intelecto pode guardar pedidos como ê¢â¬Ålembre queê¢â¬Â¦ê¢â¬Â.
+   O comando usa o motor simulado do Intelecto. Para conversar com um modelo de IA, abra o Ollama, rode `ollama list` em outro terminal e copie um nome da coluna `NAME`. Pare a ponte com Ctrl+C e execute a mesma linha acrescentando `--intelecto-model NOME-DO-MODELO-LOCAL`, com o nome copiado no lugar do marcador. A conversa passa pelo Ollama em `127.0.0.1:11434`. O adaptador mantêÂ©m estado prêÂ³prio em `~/.arckhe-painel-de-voz/intelecto` e abre a conversa com um registro vazio de ferramentas. A memêÂ³ria direta do Intelecto pode guardar pedidos como ê¢â¬Ålembre queê¢â¬Â¦ê¢â¬Â.
 
 2. **Experimente voz**. Abra o painel local, clique em **Gravar pergunta**, permita o microfone, fale e clique em **Parar e transcrever**. Revise e envie. Com o som ligado, o Piper lêÂª a resposta em portuguêÂªs. Grave comandos de atêÂ© 30 segundos. A ponte toca atêÂ© 3.000 caracteres por resposta.
 
@@ -84,6 +84,6 @@ O [Mark-LVII de FatihMakes](https://github.com/FatihMakes/Mark-LVII) êÂ© a 
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
