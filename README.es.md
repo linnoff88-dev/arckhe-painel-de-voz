@@ -1,6 +1,6 @@
 # Panel de Voz
 
-[![Panel de Voz](guia/assets/banner.es.jpg)](https://linnoff88-dev.github.io/arckhe-painel-de-voz/guia/es/)
+[![Panel de Voz](https://linnoff88-dev.github.io/arckhe-painel-de-voz/guia/)](https://linnoff88-dev.github.io/arckhe-painel-de-voz/guia/es/)
 
 **[Português](README.md) · [English](README.en.md) · Español**
 
@@ -8,7 +8,7 @@
 
 El Panel de Voz es una interfaz para quienes usan o quieren crear un asistente personal como Intelecto. Reúne el micrófono, texto que puedes corregir, conversación y un núcleo holográfico que muestra el estado del asistente. En la demostración, escuchas un briefing, un resumen hablado con datos ficticios. Para conversar con tu propio asistente, instala el puente local, el programa que conecta el panel con el asistente de tu computadora. La idea surgió de Mark-LVII, de FatihMakes.
 
-[Abrir panel](https://linnoff88-dev.github.io/arckhe-painel-de-voz/arckhe-/app/) · [Guía](https://linnoff88-dev.github.io/arckhe-painel-de-voz/guia/es/) · [Análisis de plugins](docs/ANALISE-MARK-LVII.md)
+[Abrir panel](https://linnoff88-dev.github.io/arckhe-painel-de-voz/app/) · [Guía](https://linnoff88-dev.github.io/arckhe-painel-de-voz/guia/es/) · [Análisis de plugins](docs/ANALISE-MARK-LVII.md)
 
 > Lee el README de este proyecto y averigua qué asistente uso ya. Explica cómo conectar el Panel de Voz con él y cómo probar la grabación local. Muéstrame qué piensas cambiar y espera mi aprobación antes de modificar mi sistema.
 

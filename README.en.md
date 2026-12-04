@@ -1,6 +1,6 @@
 # Voice Panel
 
-[![Voice Panel](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-painel-de-voz/guia/en/)
+[![Voice Panel](https://linnoff88-dev.github.io/arckhe-painel-de-voz/guia/)](https://linnoff88-dev.github.io/arckhe-painel-de-voz/guia/en/)
 
 **[Português](README.md) · English · [Español](README.es.md)**
 
@@ -8,7 +8,7 @@
 
 Voice Panel is an interface for people who use or want to build a personal assistant like Intelecto. It brings together a microphone, editable text, conversation, and a holographic core that shows the assistant's state. In the demo, you can hear a briefing, a spoken summary with fictional data. To talk to your own assistant, install the local bridge, the program that connects the panel to the assistant on your computer. The idea came from Mark-LVII by FatihMakes.
 
-[Open panel](https://linnoff88-dev.github.io/arckhe-painel-de-voz/arckhe-/app/) · [Guide](https://linnoff88-dev.github.io/arckhe-painel-de-voz/guia/en/) · [Plugin analysis](docs/ANALISE-MARK-LVII.md)
+[Open panel](https://linnoff88-dev.github.io/arckhe-painel-de-voz/app/) · [Guide](https://linnoff88-dev.github.io/arckhe-painel-de-voz/guia/en/) · [Plugin analysis](docs/ANALISE-MARK-LVII.md)
 
 > Read this project's README and find out which assistant I already use. Explain how to connect Voice Panel to it and how to test local recording. Show what you plan to change and wait for my approval before modifying my system.
 
